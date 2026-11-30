@@ -1,0 +1,15 @@
+# torch is installed separately in the Dockerfile (CPU wheel by default, CUDA via build arg)
+transformers==4.46.3
+tokenizers>=0.20,<0.21
+safetensors>=0.4.5
+huggingface-hub>=0.26,<1.0
+starlette==0.41.3
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+numpy==1.26.4
+pillow==11.0.0
+opencv-python-headless==4.10.0.84
+scipy==1.14.1
+matplotlib==3.9.2
+pycocotools==2.0.8
+pytest==8.3.3
