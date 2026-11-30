@@ -1,0 +1,16 @@
+# Optional NVIDIA GPU override:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up --build
+services:
+  app:
+    build:
+      args:
+        TORCH_INDEX_URL: https://download.pytorch.org/whl/cu121
+    environment:
+      DEVICE: cuda
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
