@@ -1,0 +1,72 @@
+{
+  "name": "vehicles",
+  "domain": "street / vehicles",
+  "classes": [
+    "Ambulance",
+    "Bus",
+    "Car",
+    "Motorcycle",
+    "Truck"
+  ],
+  "n_query": 60,
+  "latency_s": 8.473483602205912,
+  "device": "cpu",
+  "detector": "google/owlv2-base-patch16-ensemble",
+  "results": {
+    "zero-shot text": {
+      "AP": 0.5302092920296215,
+      "AP50": 0.6545212241533783,
+      "AP75": 0.6212869869502101,
+      "mask_AP": null,
+      "precision": 0.45569620253164556,
+      "recall": 0.72,
+      "mean_IoU_TP": 0.8777005278210575,
+      "saved_at_thr": -0.2834414516176489,
+      "saved_best": -0.2648700230462202
+    },
+    "1-shot text+fewshot": {
+      "AP": 0.5137117797005424,
+      "AP50": 0.6514274456793364,
+      "AP75": 0.6141059770987485,
+      "mask_AP": null,
+      "precision": 0.1540084388185654,
+      "recall": 0.73,
+      "mean_IoU_TP": 0.8720051542658973,
+      "saved_at_thr": -0.8970128801890784,
+      "saved_best": -0.44701288018907714
+    },
+    "1-shot fewshot only": {
+      "AP": 0.11904112021789734,
+      "AP50": 0.14288720465634996,
+      "AP75": 0.14288720465634996,
+      "mask_AP": null,
+      "precision": 0.04927536231884058,
+      "recall": 0.17,
+      "mean_IoU_TP": 0.8902457980319297,
+      "saved_at_thr": -0.8291557373319354,
+      "saved_best": -0.4534414516176484
+    },
+    "5-shot text+fewshot": {
+      "AP": 0.5862533742342129,
+      "AP50": 0.7131952224253693,
+      "AP75": 0.6822243036159679,
+      "mask_AP": null,
+      "precision": 0.17954070981210857,
+      "recall": 0.86,
+      "mean_IoU_TP": 0.8688083822655932,
+      "saved_at_thr": -0.8891557373319356,
+      "saved_best": -0.2520128801890775
+    },
+    "5-shot fewshot only": {
+      "AP": 0.228018242984993,
+      "AP50": 0.28548760337238877,
+      "AP75": 0.24839891026724417,
+      "mask_AP": null,
+      "precision": 0.15827338129496402,
+      "recall": 0.66,
+      "mean_IoU_TP": 0.8397261147249578,
+      "saved_at_thr": -0.8577271659033643,
+      "saved_best": -0.38487002304621987
+    }
+  }
+}

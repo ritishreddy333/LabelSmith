@@ -1,0 +1,60 @@
+{
+  "threshold": 0.25,
+  "fp": {
+    "localization": 133,
+    "duplicate": 9,
+    "background": 149,
+    "class": 47,
+    "other": 55
+  },
+  "misses": {
+    "confused": 3,
+    "never_found": 4,
+    "low_score": 7
+  },
+  "by_size": {
+    "large": {
+      "missed": 6,
+      "total": 72
+    },
+    "medium": {
+      "missed": 4,
+      "total": 23
+    },
+    "small": {
+      "missed": 4,
+      "total": 5
+    }
+  },
+  "by_class": {
+    "Car": {
+      "localization": 80,
+      "duplicate": 8,
+      "background": 84,
+      "class": 18,
+      "other": 15,
+      "missed": 10
+    },
+    "Ambulance": {
+      "background": 6,
+      "localization": 15,
+      "class": 27,
+      "other": 18
+    },
+    "Motorcycle": {
+      "background": 56,
+      "localization": 36,
+      "other": 16,
+      "duplicate": 1
+    },
+    "Truck": {
+      "missed": 4,
+      "class": 2,
+      "other": 6,
+      "background": 3
+    },
+    "Bus": {
+      "localization": 2
+    }
+  }
+}
