@@ -1,0 +1,53 @@
+{
+  "threshold": 0.25,
+  "fp": {
+    "duplicate": 16,
+    "background": 287,
+    "localization": 207,
+    "class": 17,
+    "other": 36
+  },
+  "misses": {
+    "never_found": 322,
+    "low_score": 22
+  },
+  "by_size": {
+    "large": {
+      "missed": 150,
+      "total": 924
+    },
+    "medium": {
+      "missed": 191,
+      "total": 445
+    },
+    "small": {
+      "missed": 3,
+      "total": 12
+    }
+  },
+  "by_class": {
+    "WBC": {
+      "duplicate": 11,
+      "localization": 24,
+      "missed": 11,
+      "background": 15,
+      "class": 13,
+      "other": 20
+    },
+    "RBC": {
+      "background": 232,
+      "missed": 285,
+      "localization": 138,
+      "duplicate": 2,
+      "class": 4,
+      "other": 11
+    },
+    "Platelets": {
+      "background": 40,
+      "localization": 45,
+      "missed": 48,
+      "duplicate": 3,
+      "other": 5
+    }
+  }
+}
