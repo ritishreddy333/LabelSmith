@@ -1,0 +1,74 @@
+{
+  "name": "aquarium",
+  "domain": "underwater animals",
+  "classes": [
+    "fish",
+    "jellyfish",
+    "penguin",
+    "puffin",
+    "shark",
+    "starfish",
+    "stingray"
+  ],
+  "n_query": 60,
+  "latency_s": 8.767723866303761,
+  "device": "cpu",
+  "detector": "google/owlv2-base-patch16-ensemble",
+  "results": {
+    "zero-shot text": {
+      "AP": 0.37116065655175434,
+      "AP50": 0.5616225865328558,
+      "AP75": 0.40149017824448685,
+      "mask_AP": null,
+      "precision": 0.40294117647058825,
+      "recall": 0.7762039660056658,
+      "mean_IoU_TP": 0.8023695859604615,
+      "saved_at_thr": 0.10620662404766223,
+      "saved_best": 0.19099011251386966
+    },
+    "1-shot text+fewshot": {
+      "AP": 0.3295998146659297,
+      "AP50": 0.4955063932852449,
+      "AP75": 0.3530957353979197,
+      "mask_AP": null,
+      "precision": 0.13968734241048916,
+      "recall": 0.7847025495750708,
+      "mean_IoU_TP": 0.7947136035511033,
+      "saved_at_thr": -0.6835546062234819,
+      "saved_best": -0.025926115733802435
+    },
+    "1-shot fewshot only": {
+      "AP": 0.024676231247056025,
+      "AP50": 0.04918258230968766,
+      "AP75": 0.02287344315193386,
+      "mask_AP": null,
+      "precision": 0.0740072202166065,
+      "recall": 0.34844192634560905,
+      "mean_IoU_TP": 0.7546198801819696,
+      "saved_at_thr": -0.691850842565044,
+      "saved_best": -0.17788888384387902
+    },
+    "5-shot text+fewshot": {
+      "AP": 0.3286450391274934,
+      "AP50": 0.4936852718601492,
+      "AP75": 0.3508711954103855,
+      "mask_AP": null,
+      "precision": 0.15,
+      "recall": 0.7648725212464589,
+      "mean_IoU_TP": 0.7899294105925625,
+      "saved_at_thr": -0.6038297984533485,
+      "saved_best": 0.03093345529007463
+    },
+    "5-shot fewshot only": {
+      "AP": 0.05230433125424266,
+      "AP50": 0.09456423827682525,
+      "AP75": 0.05862094101971587,
+      "mask_AP": null,
+      "precision": 0.08526603001364257,
+      "recall": 0.35410764872521244,
+      "mean_IoU_TP": 0.7597389390889908,
+      "saved_at_thr": -0.5449467551510416,
+      "saved_best": -0.041304505049869045
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "threshold": 0.25,
+  "fp": {
+    "class": 33,
+    "background": 262,
+    "localization": 97,
+    "other": 12,
+    "duplicate": 2
+  },
+  "misses": {
+    "confused": 37,
+    "never_found": 18,
+    "low_score": 24
+  },
+  "by_size": {
+    "large": {
+      "missed": 18,
+      "total": 92
+    },
+    "medium": {
+      "missed": 46,
+      "total": 228
+    },
+    "small": {
+      "missed": 15,
+      "total": 33
+    }
+  },
+  "by_class": {
+    "stingray": {
+      "class": 3,
+      "background": 4,
+      "missed": 4,
+      "localization": 1
+    },
+    "fish": {
+      "background": 176,
+      "class": 23,
+      "other": 10,
+      "localization": 25,
+      "missed": 15,
+      "duplicate": 2
+    },
+    "penguin": {
+      "missed": 6,
+      "localization": 15,
+      "class": 4,
+      "background": 29,
+      "other": 1
+    },
+    "starfish": {
+      "missed": 1,
+      "background": 5
+    },
+    "jellyfish": {
+      "background": 43,
+      "localization": 55,
+      "missed": 10,
+      "other": 1
+    },
+    "shark": {
+      "class": 3,
+      "missed": 24,
+      "background": 4
+    },
+    "puffin": {
+      "missed": 19,
+      "localization": 1,
+      "background": 1
+    }
+  }
+}
